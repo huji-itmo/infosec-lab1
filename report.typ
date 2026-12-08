@@ -162,4 +162,4 @@ GitHub Actions.
 хэшированием паролей BCrypt, защитой от SQL-инъекций и XSS. Реализованы
 автоматические тесты и CI/CD pipeline с SAST- и SCA-проверками.
 
-Репозиторий: `https://github.com/username/infosec-lab1`.
+Репозиторий: `https://github.com/huji-itmo/infosec-lab1`.
